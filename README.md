@@ -76,3 +76,7 @@ Version 4 expands the studio from 3D and animation into a unified system for vid
 - Shared visual identity and reusable asset pipelines.
 
 The skill does not itself provide Blender, a browser, a hosting account, or rendering hardware. It inspects and orchestrates tools available in the host environment, and reports honestly when a capability or deployment step is unavailable.
+
+## Licence
+
+MIT, free to use, change and share. See [LICENSE](LICENSE).
